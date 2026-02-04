@@ -1,6 +1,6 @@
 # Click Package Skill
 
-A comprehensive AI skill that guides developers in properly using the [Click](https://github.com/pallets/click) Python package for CLI development. This skill provides best practices, patterns, and detailed guidance for building robust command-line interfaces.
+A comprehensive AI skill that guides AI agents in properly using the [Click](https://github.com/pallets/click) Python package for CLI development. This skill provides best practices, patterns, and detailed guidance for building robust command-line interfaces.
 
 ## 📁 Skill Structure
 
